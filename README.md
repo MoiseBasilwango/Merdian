@@ -146,7 +146,7 @@ MERIDIAN is being developed in structured phases.
 
 | Phase | Focus                           | Status        |
 | ----- | ------------------------------- | ------------- |
-| 01    | Project Setup & Architecture    | ⬜ Not Started |
+| 01    | Project Setup & Architecture    | 🟡 In Progress |
 | 02    | C Programming & News Ingestion  | ⬜ Not Started |
 | 03    | Backend & PostgreSQL            | ⬜ Not Started |
 | 04    | Frontend Development with React | ⬜ Not Started |
